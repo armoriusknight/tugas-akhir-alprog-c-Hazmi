@@ -152,13 +152,15 @@ int main() {
     int pilih;
 
     do {
-        printf("\n CATAT PENGELUARAN HARI INI \n");
+        printf("============================\n");
+        printf(" CATAT PENGELUARAN HARI INI \n");
         printf("1. Tambah pengeluaran\n");
         printf("2. Lihat pengeluaran\n");
         printf("3. Lihat laporan\n");
         printf("4. Cari pengeluaran\n");
         printf("5. Urutkan pengeluaran\n");
         printf("6. Keluar\n");
+        printf("============================\n");
         printf("Pilih: ");
 
         if (scanf("%d", &pilih) != 1) {
