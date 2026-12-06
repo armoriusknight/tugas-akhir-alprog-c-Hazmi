@@ -108,7 +108,7 @@ void cari() {
         printf("Belum ada data.\n");
         return;
     }
-
+    
     printf("Nama yang dicari: ");
     scanf(" %49[^\n]", nama);
 

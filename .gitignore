@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-main.exe
-.vscode/
-=======
 *.exe
 *.o
-build/c
->>>>>>> 736cdc21d6eca157a0ba93459395100a33e34dc7
+build/
+.vscode/
