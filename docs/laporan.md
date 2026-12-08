@@ -25,4 +25,45 @@ Solusi yang dibuat adalah program berbahasa C berbasis terminal yang menyimpan d
 Menambahkan data pengeluaran,melihat data pengeluaran,hasil laporan akhir pengeluaran,pencarian data pengeluaran(dengan cara mencari nama pengeluarannya),pengurutan dari yang terbesar hingga terkecil(dari atas ke bawah).
 
 D. Batasan Program
-Program berjalan pada terminal, tanpa GUI, internet, atau basis data. Maksimum 100 data pengeluaran.
+Program berjalan pada terminal, tanpa GUI, internet, atau basis data. Maksimum 100 data pengeluaran. data pengeluarean terdiri dari nama pengeluaran, pemilihan kategori, dan jumlah uang. program ini hanya untuk satu hari saja tanpa ada jam atau pun tanggal hanya berpusat pada jumlah uang yang keluar dan untuk kategori pengeluaran nya tersebut
+
+E. Alur utama program adalah sebagai berikut:
+Program menyiapkan struct array data berkapasitas 100 dan variabel banyak = 0, Menu utama ditampilkan, lalu pengguna memasukkan pilihan. Program menjalankan satu fungsi sesuai pilihan, pilihan diluar menu menampilkan pesan "menu tidak tersedia", Setelah fungsi selesai, cara untuk keluar dari program antara dengan mengclose program tersebut atau pun dengan pilih nomer 6  di menu
+
+F. Rancangan Data
+Program menggunakan satu struct utama yang disimpan dalam array.
+
+struct Pengeluaran data[MAKS];
+
+struct Pengeluaran {
+    char nama[50];
+    int kategori;
+    float jumlah;
+};
+Digunakan untuk menyimpan:
+Nama pengeluaran nya terdiri dari 50 huruf, kategori terdiri dari 5 kategori, dan jumlah uang yang di keluarkan berbasis tanpa desimal
+
+F. Pembagian Fungsi
+fungsi tambah > menambahkan data pengeluaran dalam format nama, kategori, dan jumlah uang. 
+fungsi tampilkan > menampilkan hasil penambahan data pengeluaran tanpa di urutkan.
+fungsi laporan > menampilkan total pengeluaran, dan total antar kategori.
+fungsi cari > mencari data pengeluaran dengan format nama 
+fungsi urutkan > mengurutkan data pengeluaran dari jumlah uang yang terbesar hingga terkecil
+
+G. Pemilihan Algoritma Searching
+fungsi pencarian terdapat pada fungsi cari()
+Karena program mencari data dengan cara memeriksa setiap elemen dalam array data[] secara berurutan, mulai dari indeks pertama sampai data ditemukan atau seluruh data selesai diperiksa. 
+Sequential Search mudah diimplementasikan dan cukup efisien untuk maksimum 100 data.
+
+H. Pemilihan Algoritma Sorting
+fungsi pencarian terdapat pada fungsi urutkan()
+menggunakan algoritma Bubble Sort dengan metode pengurutan descending untuk mengurutkan data pengeluaran berdasarkan jumlah nominal dari yang terbesar hingga terkecil.
+
+I. Pengujian
+Pengujian dilakukan di terminal melalui Visual Studio Code dengan lima data uji fiktif. alur normal, kondisi belum ada data, pencarian ditemukan, pencarian tidak ditemukan, pengurutan, pilihan menu di luar rentang, kapasitas penuh, semua sesuai dengan yang di harapkan
+
+J. Kesimpulan
+program ini memberikan penyelesaian dari masalah sederhana sehari hari yang di alami semua golongan dengan fitu yang mudah di mengerti, dan kemudahan dalam pemakaian sehingga setiap pengguna dapat menghitung dengan cepat pengeluaran mereka
+
+program masih memiliki batasan: data belum tersimpan ke file, tidak ada waktu dan data haya berapa uang yang keluar saja, pengembangan yang saya harapkan dapat di berikan kedepannya seperti fitur pengingat dan batas budget harian
+
