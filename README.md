@@ -5,7 +5,7 @@ Kelas: MKB 1B
 Mata kuliah: Algoritma dan Pemrograman C - Tugas Akhir Individu
 
 Video presentasi
-https://github.com/armoriusknight/tugas-akhir-alprog-c-Hazmi
+https://youtu.be/-T03_yyBb6A?si=vC4wPuS26gz8SbHz
 
 Ringkasan
 masalah : Ketidak tahuan akan jumlah uang yang sudah di keluarkan membuat banyak orang menjadi memiliki sifat hedonisme dari kalangan muda hingga para orang tua
